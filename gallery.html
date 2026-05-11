@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | AI Image Generator</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <script src="gallery.js" defer></script>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">🎨 <span>AI Gen</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+        <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Gallery Hero -->
+    <section class="gallery-hero">
+      <h1>Your Gallery</h1>
+      <p>All your AI-generated masterpieces, saved in one place.</p>
+    </section>
+
+    <!-- Gallery Actions -->
+    <section class="section" style="padding-bottom: 20px;">
+      <div class="gallery-actions">
+        <button class="gallery-btn" id="refreshBtn">🔄 Refresh</button>
+        <button class="gallery-btn danger" id="clearBtn">🗑️ Clear All</button>
+      </div>
+    </section>
+
+    <!-- Saved Gallery -->
+    <section class="saved-gallery" id="savedGallery">
+      <!-- Images will be injected here by gallery.js -->
+    </section>
+
+    <!-- Empty State (hidden by default) -->
+    <div class="empty-state" id="emptyState" style="display: none;">
+      <div class="icon">🖼️</div>
+      <h3>No images yet</h3>
+      <p>Generate some images on the home page and they will appear here automatically.</p>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">🎨 <span>AI Gen</span></a>
+        <p>Transform your imagination into stunning visuals with the power of artificial intelligence.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p> AI Image Generator. Built by MohdAmaan.</p>
+    </div>
+  </footer>
+</body>
+</html>
+
